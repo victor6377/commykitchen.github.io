@@ -1,0 +1,149 @@
+body {
+	font-family: 'Montserrat', sans-serif;
+
+}
+
+/* Utilty Classes*/
+
+.img-responsive {
+  max-width: 100%;
+}
+
+.hero_image {
+	background: url(images/heroimage.jpg) no-repeat;
+	-webkit-background-size: cover;
+	background-size: cover;
+	height: 100vh;
+	position: relative;
+}
+
+.hero_wrapper {
+	color:white;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+}
+
+.hero_wrapper h1 {
+	font-size: 2.4rem;
+	text-align: center;
+}
+.hero_wrapper p{
+	line-height: 22px;
+	text-align: center;+
+
+}
+
+
+.hero_wrapper span {
+	margin-left: 5rem;
+	display: inline-block;
+	margin-bottom: .5rem;
+	color: orange;
+	font-weight: bold;
+}
+
+.form_code {
+	text-align: center;
+}
+
+.form_code .post_code {
+	display: block;
+	width: 80%;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 2rem;
+	padding: .6rem;
+	border:none;
+	outline:none;
+}
+
+.form_code button {
+	width: 40%;
+	text-align: center;
+	background-color: #00bab1;
+	padding: .6rem;
+	margin:1rem auto 0rem;
+	border: none;
+	border-radius: .3rem;
+	font-weight: bold;
+	color: #fff;
+	display: inline-block;
+
+}
+
+	.form_code button:hover {
+    background-color: red;
+
+}
+
+/*  Product Section */
+
+.product {
+	width: 90%;
+	margin-top: .3rem;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.product__list__item {
+	float: left;
+	width: 32%;
+	margin-left: .5rem;
+}
+
+
+.product__list__item:first-of-type {
+	margin-left: 0;
+}
+
+
+
+/*Call To Action */
+.cta{
+	margin: 100px auto;
+	width:80%;
+	background: url(images/salmon.jpg) no-repeat;
+	background-size: cover;
+	border-radius: 10px;
+	text-align: center;
+	padding: 100px 0;
+}
+.hero-btn{
+	color: #f44336;
+}
+.cta h1{
+	color: #fff; /*WHITE color*/
+	margin-bottom: 40px;
+	padding: 0;
+
+}
+
+
+/*footer*/
+.Footer{
+margin: 100px auto;
+	width:80%;
+	background-color: black;
+	background-size: cover;
+	border-radius: 10px;
+	text-align: center;
+	padding: 100px 0;	
+	text-align: center;
+	 padding: 10px;
+	 color: white;
+}
+
+.Footer h4{
+	margin-bottom: 25px;
+	margin-top: 20px;
+	font-weight: 600;
+}
+s
+
+@media screen and (max-width: 700px) {
+	.product__list__item { 
+		width: 100%;
+		float: none;
+	}
